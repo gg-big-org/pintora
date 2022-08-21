@@ -56,3 +56,9 @@ export function getQuotedWord(token) {
   const v = tv(token)
   return v.slice(1, v.length - 1)
 }
+
+export function makeNth(n: number) {
+  return function (d: unknown[]) {
+    return d[n]
+  }
+}

@@ -1,0 +1,51 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`class parser can parse methods and fields 1`] = `
+{
+  "classes": {
+    "C1": {
+      "annotation": "",
+      "fullName": "C1",
+      "members": [
+        {
+          "access": "public",
+          "isMethod": false,
+          "modifier": null,
+          "name": "field1",
+          "raw": "string field1",
+          "typeName": "string",
+        },
+        {
+          "access": "public",
+          "isMethod": true,
+          "modifier": null,
+          "name": "method1()",
+          "raw": "int method1()",
+          "typeName": "int",
+        },
+        {
+          "access": "public",
+          "isMethod": false,
+          "modifier": null,
+          "name": "field2",
+          "raw": "field2: number",
+          "typeName": "number",
+        },
+        {
+          "access": "public",
+          "isMethod": true,
+          "name": "method2()",
+          "raw": "method2()",
+          "typeName": "",
+        },
+      ],
+      "name": "C1",
+      "namespace": "",
+    },
+  },
+  "configParams": [],
+  "overrideConfig": {},
+  "relations": [],
+  "title": "",
+}
+`;
