@@ -2,6 +2,7 @@
 import { BaseDiagramIR } from '../util/ir'
 import { ActionHandler, BaseDb, MakeAction } from '../util/base-db'
 
+/** type to represent one class  */
 export type TClass = {
   name: string
   fullName: string

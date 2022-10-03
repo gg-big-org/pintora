@@ -322,6 +322,23 @@ dotDiagram
 `),
 }
 
+export const classExample: DiagramExample = {
+  name: 'Class Diagram',
+  description: 'Sample for a classDiagram',
+  code: stripStartEmptyLines(`
+classDiagram
+
+class Fruit {
+  float sweetness
+}
+
+class Apple {
+}
+
+Fruit <|-- Apple
+`),
+}
+
 export const EXAMPLES = {
   sequence: sequenceExample,
   er: erExample,
@@ -331,4 +348,5 @@ export const EXAMPLES = {
   mindmap: mindmapExample,
   gantt: ganttExample,
   dot: dotExample,
+  class: classExample,
 }

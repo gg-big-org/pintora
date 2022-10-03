@@ -4,7 +4,7 @@ import artist from './artist'
 import { parse } from './parser'
 import { ClassConf } from './config'
 
-export { ClassConf, ClassIR }
+export type { ClassConf, ClassIR }
 
 export const classDiagram: IDiagram<ClassIR, ClassConf> = {
   pattern: /^\s*classDiagram/,

@@ -111,7 +111,7 @@ classStatement ->
           type: 'addClass',
           name: tv(d[1]),
           members,
-        } as action
+        } as Action
       }
     %}
   | "class" %VALID_TEXT %NL {%
@@ -120,7 +120,7 @@ classStatement ->
           type: 'addClass',
           name: tv(d[1]),
           members: [],
-        } as action
+        } as Action
       }
     %}
 
